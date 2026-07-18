@@ -1,0 +1,66 @@
+name: Build and Deploy GitHub Pages
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "4.0"
+
+      - name: Install Asciidoctor
+        run: gem install asciidoctor
+
+      - name: Build HTML site
+        run: |
+          mkdir -p site/dist
+          while IFS= read -r -d '' source_file; do
+            relative_path="${source_file#site/src/}"
+            output_file="site/dist/${relative_path%.adoc}.html"
+
+            mkdir -p "$(dirname "$output_file")"
+            asciidoctor -D "$(dirname "$output_file")" -o "$(basename "$output_file")" "$source_file"
+          done < <(find site/src -type f -name '*.adoc' -print0)
+
+          while IFS= read -r -d '' static_file; do
+            output_file="site/dist/${static_file#./}"
+            mkdir -p "$(dirname "$output_file")"
+            cp "site/src/${static_file#./}" "$output_file"
+          done < <(cd site/src && find . -type f ! -name '*.adoc' -print0)
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
