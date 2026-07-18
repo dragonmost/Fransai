@@ -39,7 +39,7 @@ Atandu ke le Kanada ai fondy sur dai princip ki rekonnai la suprymasi de Dieu y 
 
 .Liberty fondamantal
 [start={counter:list-counter}]
-. Cakin a lai liberty fondamantal suivant:
+. Cakun a lai liberty fondamantal suivant:
 .. liberty de konsians y de relijion;
 .. liberty de pensy, de kroihans, d'opinion y d'expraision, i conpri la liberty de la prai y dai otre moihan de kommunikasion;
 .. liberty de ryunion pasifik;
