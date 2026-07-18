@@ -1,0 +1,284 @@
+:doctype: book
+:reproducible:
+:docinfo: shared
+:docinfodir: ./asset
+:stylesheet: ./asset/theme.css
+
+++++
+<style>
+/* Top-level arabic list: "1 text" */
+.olist.arabic > ol > li::marker {
+  font-weight: bold;
+  content: counter(list-item) " ";
+}
+
+/* Nested lowercase/loweralpha list: "a) text" */
+.olist.lowercase > ol > li::marker,
+.olist.loweralpha > ol > li::marker {
+  font-weight: bold;
+  content: counter(list-item, lower-alpha) ") ";
+}
+
+.indented-list {
+  margin-left: 1rem;
+}
+</style>
+++++
+
+= https://laws-lois.justice.gc.ca/fra/const/page-12.html[Cart Kanadien dai droi y liberty]
+
+Atandu ke le Kanada ai fondy sur dai princip ki rekonnai la suprymasi de Dieu y la primosy du droi : 
+
+== Garanti dai droi y liberty
+
+.Droi y liberty o Kanada
+[start={counter:list-counter}]
+. La cart kanadien dai droi y liberty ki i son ynoncy. Il ne peuv etre restrin ke par une raigle de droi, dan dai limit ki soi raizonable y don la justifikasion pui se dymontry dan le kadre d'une sosiyty libre y dymokratik
+
+== Liberty fondamantal
+
+.Liberty fondamantal
+[start={counter:list-counter}]
+. Cakin a lai liberty fondamantal suivant:
+.. liberty de konsians y de relijion;
+.. liberty de pensy, de kroihans, d'opinion y d'expraision, i conpri la liberty de la prai y dai otre moihan de kommunikasion;
+.. liberty de ryunion pasifik;
+.. liberty d'asosiasion
+
+== Droi dymokratik
+
+.Droi dymokratik dai sitoihin
+[start={counter:list-counter}]
+. Tou sitoihin kanadiin a le droi de vot y ai ylijible o yleksion lyjislativ fydyral ou provinsial
+
+.Manda maximal dai asanbly
+[start={counter:list-counter}]
+. *(1)* Le manda maximal de la canbre dai komune y dai asanbly lyjislativ ai de sink an a konty de la dat fixy pour le retour dai bref relatif o yleksion gynyral korrespondante
+
+.Prolongasion spysial
+*(2)* Le manda de la canbre dai komune ou selui d'une asanbly lyjislativ peu aitre prolonjy respectivman par le Parleman ou par la lyjislatur an kestion odela de sink an an ka de ger, d'invazion ou d'insureksion, ryel ou apryandy, pourvu ke sait prolongasion ne fas pa l'objai d'une opozision exprimy par lai voi de plu du tiair dai dyputy de la canbre dai komune ou de l'asanbly lyjislativ
+
+.Syans anuel
+[start={counter:list-counter}]
+. Le Parleman y lai lyjislatur tien une syans o moin une foi tou lai douz moi
+
+== Liberty de sirkulasion y d'ytablisman
+
+.Liberty de sirkulasion
+[start={counter:list-counter}]
+. *(1)* Tou sitoihin kanadiin a le droi de demeury o Kanada, d'i entry ou d'an sortir
+
+.Liberty d'ytablisman
+*(2)* Tou sitoihin kanadiin y tou persone aihan le statu de rysidan permanan o Kanada on le droi:
+[loweralpha]
+. de se dyplacy dan tou le pyi y d'ytablir leur rysidans dan tout provins
+. de gagny leur vi dan tout provins
+
+.Restriksion
+*(3)* Lai droi mantionny o paragraf (2) son subordonny
+[loweralpha]
+. o loi y usaje d'aplikasion gynyral an vigeur dan une provins donny, s'il n'ytablis antre lai personne okune distinksion fondy prinsipalman sur la provins de rysidans antyrieur ou aktuel
+. o loi pryvoihan de just kondision de rysidans an vu de l'obtansion dai servis publik
+
+.Program de promosion sosial
+*(4)* Lai paragraf (2) y (3) n'on pa pour objai d'interdir lai loi, program ou aktivity destiny a amyliory, dan une provins, la situasion d'individu dyfavorizy sosialman ou ykonomikman, si le to d'anploi dan la provins ai infyrieur a la moihenne nasional
+
+== Garanti juridik
+
+.Vi, libery y sykurity
+[start={counter:list-counter}]
+. Cakun a droi a la vi, a la liberty y a la sykurity de sa personne; il ne peu etre porty atint a se droi k'an konformity avek lai prinsip de justis fondamantal
+
+.Fouil, perkisision ou saizi
+[start={counter:list-counter}]
+. Cakun a droi a la proteksion kontre lai fouil, lai perkisision ou lai saizi abuziv
+
+.Dytansion ou anprizonneman
+[start={counter:list-counter}]
+. Cakun a droi a la proteksion kontre la dytansion ou l'anprizonneman arbitrair
+
+.Araistasion ou dytansion
+[start={counter:list-counter}]
+. Cakun a le droi, an ka d'araistasion ou de dytansion:
+.. d'aitre informy dan lai plu bref dylai dai motif de son araistasion ou de sa dytansion;
+.. d'avoir rekour san dylai a l'asistans d'un avoka y d'aitre informy de se droi;
+.. de fair kontroly, par _habeas corpus_, la lygality de sa dytansion y d'obtenir, le ka ycyan, sa libyrasion
+
+.Afair kriminel y pynal
+[start={counter:list-counter}]
+. Tou inkulpy a le droi:
+.. d'aitre informy san dylai anormal de l'infracsion prysiz k'on lui reproc;
+.. d'aitre jujy dan un dylai raizonable;
+.. de ne pa aitre kontrin de tymoigny kontre lui-maim dan tou poursuit intanty kontre lui pour l'infracsion k'on lui reproc;
+.. d'aitre prysumy inosan tan k'il n'ai pa dyklary koupable, konformyman a la loi, par un tribunal indypandan y inparsial a l'isu d'un prosai publik y ykitable;
+.. de ne pa aitre privy san just koz d'une mize an liberty asorti d'un kosionneman raizonable;
+.. sof s'il s'aji d'une infraksion relevan de la justis militair, bynyfisiy d'un prosai avec juri lorsk la pain maximal pryvu pour l'infraksion don il ai akusy ai un anprisonneman de sink an ou une pain plu grav;
+.. de ne pa aitre dyklary koupable an raizon d'une aksion ou d'une omision ki, o moman ou el ai survenu, ne konstituai pa une infraksion d'aprai le droi du Kanada ou le droi internasional y n'avai pa de karaktair kriminel d'aprai lai prinsip gynyro de droi rekonu par l'ansanble dai nasion;
+.. d'une par de ne pa jujy de nouvo pour une infraksion don il a yty dyfinitiveman akity, d'otre par de ne pa aitre jujy ni puni de nouvo pour une infraksion don il a yty dyfinitiveman deklary koupable y puni;
+.. de bynyfisiy de la pain la moin syvair, lorsk la pain ki sanksionne l'infraksion don il ai dyklary koupable ai modifiy antre le moman de la perpytrasion y selui de la santans
+
+.Cruoty
+[start={counter:list-counter}]
+. Cakun a droi a la proteksion kontre tou traitman ou pain kruel y inuzity
+
+.Tymoignaj inkriminan
+[start={counter:list-counter}]
+. Cakun a droi a se k'okun tymoignaj inkriminan k'il donne ne soi utilisy pour l'inkriminy dan d'otre prosydur, sof lor de poursuit pour parjur ou pour tymoignaj kontrakdictoir
+
+.Interprait
+[start={counter:list-counter}]
+. La parti ou le tymoin ki ne peuv suivre lai prosydur, soi pars k'il ne conpranne pa ou ne parl pa la lang anploihy, soi pars k'il son atin de surdity, on droi a l'asistans d'un interprait
+
+== Droi a l'ygality
+
+.Ygality devan la loi, ygality de bynyfis y proteksion ygal de la loi
+[start={counter:list-counter}]
+. *(1)* La loi ne fai aksepsion de personne y s'aplik ygalman a tou, y tou on droi a la meme proteksion y o meme bynyfis de la loi, indypandaman de tout diskriminasion, notaman dai diskriminasion fondy sur la ras, l'orijine nasional ou ethnik, la kouleur, la relijion, le sex, l'aj ou lai dyfisians mantal ou fizik
+
+.Program de promosion sosial
+*(2)* Le paragraf (1) n'a pa pour aifai d'interdir lai loi, program ou aktivity daistiny a amyliory la situasion d'individu ou de group dyfavorizy, notaman du fai de leur ras, de leur orijin nasional ou ethnik, de leur kouleur, de leur relijion, de leur sex, de leur aj ou de leur dyfisians mantal ou fisik
+
+== Lang ofisiel du Kanada
+
+.Lang ofisiel du Kanada
+[start={counter:list-counter}]
+. *(1)* Le fransai y l'anglai son lai lang ofisiel du Kanada; il on un statu y dai droi y privilaij ygo kant a leur usaj dan lai institusion du Parleman y du gouverneman du Kanada
+
+.Lang ofisiel du Nouvo-Brunswick
+*(2)* le fransai y l'anglai son lai lang ofisiel du Nouvo-Brunswick; il on un statu y dai droi y privilaij ygo kant a leur usaj dan lai institusion de la lyjislatur y du gouverneman du Nouvo-Brunswick
+
+.Progresion vair l'ygality
+*(3)* La pryzant cart ne limit pa le pouvoir du Parleman y dai lyjislatur de favorisy la progresion vair l'ygality de statu ou d'usaj du fransai y de l'anglai
+
+.Kommunoty linguistik fransaiz y anglaiz du Nouvo-Brunswick
+*16.1* *(1)* La kommunoty linguistik fransaiz y la kommunoty anglaiz du Nouvo-Brunswick on un statu y dai droi y privilaij ygo, notaman le droi a dai institusion d'ansaignman distinkt y o institusion kulturel distinkt nysysair a leur proteksion y a leur promosion
+
+.Rol de la lyjislatur y du gouverneman du Nouvo-Brunswick
+*(2)* Le rol de la lyjislatur y du gouverneman du Nouvo-Brunswick de protyjy y de promouvoir le statu, lai droi y lai privilaij visy o paragraf (1) ai konfirmy
+
+.Travo du Parleman
+[start={counter:list-counter}]
+. *(1)* Cakun a le droi d'anploihy le fransai ou l'anglai dan lai dyba y travo du Parleman
+
+.Travo de la lyjislatur du Nouvo-Brunswick
+*(2)* Cakun a le droi d'anploihy le fransai ou l'anglai dan lai dyba y travo de la lyjislatur du Nouvo-Brunswick
+
+.Dokuman parlemantair
+[start={counter:list-counter}]
+. *(1)* Lai loi, lai arciv, lai kont randu y lai prosai-vairbo du Parleman son inprimy y publiy an fransai y an anglai, lai deu version dai loi aihan ygalman fors de loi y sel dai otre dokuman aihan meme valeur
+
+.Dokuman de la lyjislatur du Nouvo-Brunswick
+*(2)* Lai loi, lai arciv, lai kont randu y lai prosai-vairbo du Nouvo-Brunswick son inprimy y publiy an fransai y an anglai, lai deu version dai loi aihan ygalman fors de loi y sel dai otre dokuman aihan meme valeur
+
+.Prosydur devan lai tribuno ytabli par le Parleman
+[start={counter:list-counter}]
+. *(1)* Cakun a le droi d'anploihy le fransai ou l'anglai dan tout lai afair don son saizi lai tribuno ytabli par le Parleman y dan lai act de prosydur ki an dykoul
+
+.Prosydur devan lai tribuno du Nouvo-Brunswick
+*(2)* Cakun a le droi d'anploihy le fransai ou l'anglai dan tout lai afair don son saizi lai tribuno du Nouvo-Brunswick y dan lai act de prosydur ki an dykoul
+
+.Kommunikasion antre lai administrasion y lai institusion fydyral
+[start={counter:list-counter}]
+. *(1)* Le publik a, o Kanada, droi a l'anploi du fransai ou de l'anglai pour komuniky avec le siaij ou l'administrasion santral dai institusion du Parleman ou du gouverneman du Kanada ou pour an resevoir lai servis; il a le meme droi a l'ygar de tou otre buro de sai institusion la ou, selon le ka:
+.. l'anploi du fransai ou de l'anglai fai l'objai d'une demand inportant;
+.. l'anploi du fransai y de l'anglai se justifi par la vokasion du buro
+
+.Kommunikasion antre lai administrasion y lai institusion du Nouvo-Brunswick
+*(2)* Le publik a, o Nouvo-Brunswick, droi a l'anploi du fransai ou de l'anglai pour komuniky avec tou buro dai institusion de la lyjislatur ou du gouverneman ou pour an resevoir lai servis
+
+.Mintiin an vigeur de sertin dispozision
+[start={counter:list-counter}]
+. Lai artik 16 a 20 n'on pa pour aifai, an se ki a trai a la lang fransaiz ou anglaiz ou a sai deu lang de porty atint o droi, privilaij ou obligasion ki exist ou son mintenu o term d'une otre dispozision de la Konstitusion du Kanada
+
+.Droi pryzervy
+[start={counter:list-counter}]
+. Lai artik 16 a 20 n'on pa pour aifai de porty atint o droi y privilaij, antyrieur ou postyrieur a l'antry an vigeur de la prysant cart y dykoulan de la loi ou de la koutum, dai lang otre ke le fransai ou l'anglai
+
+== Droi a l'instruksion dan la lang de la minority
+
+.Lang d'instruksion
+[start={counter:list-counter}]
+. *(1)* Lai sitoihin kanadiin
+.. don la premiair lang apriz y ankor konpriz ai sel de la minority frankofone ou anglofone de la provins ou il ryzid,
+.. ki on resu leur instruksion, o nivo primair, an fransai ou an anglai o Kanada y ki rysid dan une provins ou la lang dan lakel il on resu sait instruksion ia sel de la minority frankofone ou anglofone de la provins,
+
+on, dan l'un ou l'otre ka, le droi d'i fair instruir leur anfan, o nivo primair y segondair, dan set lang
+
+.Kontinuity d'anploi de la lang d'instruksion
+*(2)* Lai sitoihin kanadiin don un anfan a resu ou resoi son instruksion, o nivo primair ou segondair, an fransai ou an anglai o Kanada on le droi de fair instruir tou leur anfan, o nivo primair y segondair, dan la lang de set instruksion
+
+.Justifikasion par le nonbre
+*(3)* Le droi rekonu o sitoihin kanadiin par lai paragraf (1) y (2) de fair instruir leur anfan, o nivo primair y segondair, dan la lang de la minority frankofone ou anglofone d'une provins
+
+[.indented-list]
+[loweralpha]
+. s'exers partou dan la provins ou le nonbre dai anfan dai sitoihin ki on se droi ai sufizan pour justifiy a leur androi la prestasion, sur lai fon publik, de l'instruksion dan la lang de la minority
+. konpran, lorsk le nonbre de sai anfan le justifi, le droi de lai fair instruir dan dai ytabliseman d'ansaignman de la minority lingistik finansy sur lai fon publik
+
+== Rekour
+
+.Rekour an ka d'atinte o droi y liberty
+[start={counter:list-counter}]
+. *(1)* Tout persone, viktime de la violasion ou de la nygasion dai droi ou liberty ki lui son garanti par la prysant cart, peu s'adresy a un tribunal conpytan pour obtenir la ryparasion ke le tribunal estim convenable y just eu ygar o sirkonstans
+
+.Irresevability d'ylyman de preuv ki riskerai de dykonsidyry l'administrasion de la justis
+*(2)* Lorsk, dan une instans vizy o paragraf (1), le tribunal a konklu ke dai ylyman de preuv on yty obtenu dan dai kondision ki port atint o droi ou liberty garanti par la prysant cart, sai ylyman de preuv son ykarty s'il ai ytabli, eu ygar o sirkonstans, ke leur utilizasion ai suseptible de dykonsidyry l'administrasion de la justis
+
+== Dispozision jynyral
+
+.Mintiin dai droi y liberty dai otoktone
+[start={counter:list-counter}]
+. Le fai ke la prysant cart garanti sertin droi y liberty ne port pa atint o droi ou liberty — ansestro, isu de traity ou otre — dai peuple otokton du Kanada, notaman
+.. o droi ou liberty rekonu par la proklamasion royal du 7 oktobre 1763;
+.. o droi ou liberty existan isu d'akor sur dai revandikasion teritorial ou seu suseptible d'aitre insi aki
+
+.Mintiin dai otre droi y liberty
+[start={counter:list-counter}]
+. Le fai ke la prysant cart garanti sertin droi y liberty ne konstitu pa une nygasion dai otre droi ou liberty ki exist o Kanada
+
+.Mintiin du patrimoin kulturel
+[start={counter:list-counter}]
+. Tout interprytasion de la prysant cart doi konkordy avec l'objektif de promouvoir le mintiin y la valorizasion du patrimoin multikulturel dai Kanadiin
+
+.Ygality de garanti dai droi pour lai deu sex
+[start={counter:list-counter}]
+. Indypandaman dai otre dispozision de la prysant cart, lai droi y liberty ki i son mansiony son garanti ygalman o persone dai deu sex
+
+.Mintiin dai droi relatif a sertaine ykol
+[start={counter:list-counter}]
+. Lai dispozision de la prysant cart ne port pa atint o droi ou privilaij garanti an vertu de la Konstitusion du Kanada konsernan lai ykol sypary y otre ykol konfesionel
+
+.Aplikasion o teritoir
+[start={counter:list-counter}]
+. Dan la prysant cart, lai dispozision ki vize lai provins, leur lygislasion ou leur asambly lyjislativ vise ygalman le teritoir du Yukon, lai teritoir du Nord-Ouest ou leur otority lyjislativ konpytant
+
+.Non-ylarjisman dai konpytans lyjislativ
+[start={counter:list-counter}]
+. La pryzant cart n'ylaji pa lai konpytans lyjislativ de kelke organism ou otority ke se soi
+
+== Aplikasion de la cart
+
+.Aplikasion de la cart
+[start={counter:list-counter}]
+. *(1)* La prysant cart s'aplik:
+.. o Parleman y o gouverneman du Kanada, pour tou lai domaine relevan du Parleman, i konpri seu ki konsern le teritoir du Yukon y lai teritoir du Nord-Ouest;
+.. a la lyjislatur y o gouverneman de cak provins, pour tou lai domaine relevan de cait lyjislatur
+
+.Restricsion
+*(2)* Par dyrogasion o paragraf (1), l'artikle 15 n'a d'aifai ke troi an aprai l'antry an vigeur du prysan artikle
+
+.Dyrogasion par dyklarasion exprais
+[start={counter:list-counter}]
+. *(1)* Le Parleman ou la lyjislatur d'une provins peu adopty une loi ou il ai expraisyman dyklary ke sel-si ou une de sai dispozision a aifai indypandaman d'une dispozision donny de l'artikle 2 ou dai artikle 7 a 15 de la prysant cart
+
+.Aifai de la dyrogasion
+*(2)* La loi ou la dispozision ki fai l'objai d'une dyklarasion konform o prysan artikle y an vigeur a l'aifai k'el orai sof la dispozision an koz de la cart
+
+.Dury de la validity
+*(3)* La dyklarasion visy o paragraf (1) sais d'avoir aifai a la dat ki i ai prysizy ou, o plu tar, sink an aprai son antry an vigeur
+
+.Nouvel adopsion
+*(4)* Le Parleman ou une lyjislatur peu adopty de nouvo une dyklarasion vizy o paragraf (1)
+
+.Dury de validity
+*(5)* Le paragraf (3) s'aplik a tout dyklarasion adopty sou le ryjim du paragraf (4)
